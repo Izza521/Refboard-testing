@@ -2729,7 +2729,7 @@ var Board = (() => {
     $('#swGo').onclick = () => put($('#swc').value);
   }
   function textSheet(title, val, btn, done) {
-    openSheet(`<h3>${title}</h3><textarea id="bt" rows="3" placeholder="e.g. Warm japandi café, soft daylight">${esc(val)}</textarea><div class="row"><button class="btn" data-act="close">Cancel</button><button class="btn pri" id="btGo">${btn}</button></div>`);
+    openSheet(`<h3>${title}</h3><textarea class="in" id="bt" rows="4" style="min-height:120px" placeholder="e.g. Warm japandi café, soft daylight">${esc(val)}</textarea><div class="row"><button class="btn" data-act="close">Cancel</button><button class="btn pri" id="btGo">${btn}</button></div>`);
     setTimeout(() => $('#bt')?.focus(), 80);
     $('#btGo').onclick = () => { const t = $('#bt').value.trim(); closeSheet(); if (t) done(t); };
   }
